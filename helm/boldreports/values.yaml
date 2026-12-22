@@ -52,6 +52,17 @@ persistentVolume:
       
   onpremise:
     hostPath: ''
+  oke:
+    volumeHandle: ''
+    volumeMode: FileSystem
+    blockVolume:
+      blockVolumeEnable: false
+      blockVolumeCapacity: 3Gi
+      blockVolumeAccessModes: ReadWriteOnce
+      storageClassExists: false
+      blockVolumeStorageClass: ''
+      blockVolumeReclimPolicy: Delete
+      blockVolumeName: ''
 
   useExistingClaim: false
   claimName: ''
